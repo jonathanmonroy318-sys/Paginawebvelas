@@ -1,0 +1,21 @@
+.accordion-button{
+    background-color: rgba(145, 109, 18, 0.664);
+    color: rgb(13, 13, 14);
+}
+.accordion-button :not(.collapseOne) {
+    background-color: chartreuse;
+    color: black;
+}
+.accordion-body{
+    background-color: rgb(180, 89, 28);
+    color: rgb(10, 6, 0);
+}
+body{
+    background-color: saddlebrown;
+}
+.card-body{
+    background-color: rgba(134, 66, 17, 0.596);
+}
+.card-body{
+background-color: peru;
+}
